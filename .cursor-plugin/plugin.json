@@ -1,0 +1,11 @@
+{
+  "name": "ploydr",
+  "description": "Deploy and run your apps on Ploydr hosting from your AI: projects, logs, environment variables, databases, file storage, domains and cron jobs.",
+  "version": "1.0.0",
+  "author": { "name": "Zofte s.r.o." },
+  "homepage": "https://ploydr.com",
+  "repository": "https://github.com/lukas329/ploydr-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["hosting", "deployment", "mcp", "backend", "database"],
+  "logo": "assets/logo.png"
+}
